@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "AI gebruiken om toetsen te ontwerpen"
-nav_label: "AI gebruiken om toetsen te ontwerpen"
-permalink: "/ai-gebruiken-om-toetsen-te-ontwerpen/index.html"
-order: 7
-icon: "/assets/navigatie/site-start-8.webp"
-topics: [{"href": "#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen", "label": "Thema 6. AI gebruiken om toetsen te ontwerpen", "icon": "/assets/navigatie/site-start-8.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#1-ai-als-ontwerpassistent-niet-als-vervanger", "label": "1. AI als ontwerpassistent, niet als vervanger", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#2-waarvoor-kan-ai-wel-goed-worden-gebruikt-bij-toetsontwerp", "label": "2. Waarvoor kan AI wél goed worden gebruikt bij toetsontwerp?", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#3-waarvoor-is-ai-minder-geschikt-of-onwenselijk", "label": "3. Waarvoor is AI minder geschikt of onwenselijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#4-een-veilige-en-bruikbare-werkwijze-voor-docenten", "label": "4. Een veilige en bruikbare werkwijze voor docenten", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#5-concrete-voorbeelden-voor-mbo-en-hbo", "label": "5. Concrete voorbeelden voor mbo en hbo", "icon": "/assets/navigatie/prompts-voorbeeld.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#6-wat-betekent-dit-voor-de-eigen-praktijk", "label": "6. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}]
----
-
 <span id="h.o1mazihs6cat"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown" aria-label="Bewerk Thema 6. AI gebruiken om toetsen te ontwerpen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-8.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.md" aria-label="Bewerk Thema 6. AI gebruiken om toetsen te ontwerpen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-8.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.x4b3np3ll8io"></span>
 
@@ -135,13 +125,13 @@ Stap zeven is: **documenteer kort hoe AI in het ontwerp is gebruikt.** Dat helpt
 
 ### 5. Concrete voorbeelden voor mbo en hbo
 
-**Mbo-voorbeeld 1: Zorg of Welzijn.****<br>**Een docent wil een nieuwe casustoets maken over observeren en rapporteren. AI wordt gebruikt om drie eerste cliëntscenario’s te genereren met verschillende zorgzwaartes. Daarna kiest de docent één scenario, voegt echte beroepscontext toe, verwijdert onrealistische elementen en schrijft zelf de beoordelingscriteria. Vervolgens test de docent of AI de casus te makkelijk kan oplossen en scherpt de opdracht aan door ook prioritering en verantwoording te vragen. Zo helpt AI bij de eerste ontwerpfase, maar blijft de docent inhoudelijk in regie. ([npuls.nl](<https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf>))
+**Mbo-voorbeeld 1: Zorg of Welzijn.**<br>Een docent wil een nieuwe casustoets maken over observeren en rapporteren. AI wordt gebruikt om drie eerste cliëntscenario’s te genereren met verschillende zorgzwaartes. Daarna kiest de docent één scenario, voegt echte beroepscontext toe, verwijdert onrealistische elementen en schrijft zelf de beoordelingscriteria. Vervolgens test de docent of AI de casus te makkelijk kan oplossen en scherpt de opdracht aan door ook prioritering en verantwoording te vragen. Zo helpt AI bij de eerste ontwerpfase, maar blijft de docent inhoudelijk in regie. ([npuls.nl](<https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf>))
 
-**Mbo-voorbeeld 2: Techniek of ICT.****<br>**Een docent wil een praktijktoets voorbereiden rond storingsanalyse. AI helpt om tien varianten van storingsmeldingen te maken en om taalgebruik te vereenvoudigen voor studenten op niveau 2 of 3. De docent kiest daarna welke situaties realistisch zijn, koppelt ze aan een concrete simulatieopstelling en maakt zelf een observatielijst. AI versnelt dus de variatie en taalafstemming, maar niet de kern van de beoordeling. ([Publications Office of the EU](<https://op.europa.eu/en/publication-detail/-/publication/d81a0d54-5348-11ed-92ed-01aa75ed71a1/language-en>))
+**Mbo-voorbeeld 2: Techniek of ICT.**<br>Een docent wil een praktijktoets voorbereiden rond storingsanalyse. AI helpt om tien varianten van storingsmeldingen te maken en om taalgebruik te vereenvoudigen voor studenten op niveau 2 of 3. De docent kiest daarna welke situaties realistisch zijn, koppelt ze aan een concrete simulatieopstelling en maakt zelf een observatielijst. AI versnelt dus de variatie en taalafstemming, maar niet de kern van de beoordeling. ([Publications Office of the EU](<https://op.europa.eu/en/publication-detail/-/publication/d81a0d54-5348-11ed-92ed-01aa75ed71a1/language-en>))
 
-**Hbo-voorbeeld 1: Bedrijfskunde of Finance.****<br>**Een docent wil een casus ontwerpen waarin studenten een beleidsadvies schrijven. AI wordt gebruikt om drie actuele organisatiescenario’s te genereren, plus een eerste set mogelijke dilemma’s. Daarna selecteert de docent één context, voegt lokale gegevens en tegengestelde belangen toe en laat AI nog één keer meedenken over mogelijke beoordelingscriteria. De definitieve rubric wordt daarna handmatig aangescherpt op niveau, argumentatie en beroepsmatige afweging. ([teqsa.gov.au](<https://www.teqsa.gov.au/sites/default/files/2025-09/enacting-assessment-reform-in-a-time-of-artificial-intelligence.pdf>))
+**Hbo-voorbeeld 1: Bedrijfskunde of Finance.**<br>Een docent wil een casus ontwerpen waarin studenten een beleidsadvies schrijven. AI wordt gebruikt om drie actuele organisatiescenario’s te genereren, plus een eerste set mogelijke dilemma’s. Daarna selecteert de docent één context, voegt lokale gegevens en tegengestelde belangen toe en laat AI nog één keer meedenken over mogelijke beoordelingscriteria. De definitieve rubric wordt daarna handmatig aangescherpt op niveau, argumentatie en beroepsmatige afweging. ([teqsa.gov.au](<https://www.teqsa.gov.au/sites/default/files/2025-09/enacting-assessment-reform-in-a-time-of-artificial-intelligence.pdf>))
 
-**Hbo-voorbeeld 2: Lerarenopleiding of Social Work.****<br>**Een docent gebruikt AI om voorbeeldfeedback te genereren op drie concept-handelingsplannen. Niet om die feedback direct aan studenten te geven, maar om te onderzoeken welke soort aanwijzingen of valkuilen AI ziet. Daarna bepaalt de docent zelf welke feedback pedagogisch passend is en welke niet. In dit voorbeeld helpt AI dus niet alleen bij toetsontwerp, maar ook bij het aanscherpen van feedback- en begeleidingscriteria. ([unesdoc.unesco.org](<https://unesdoc.unesco.org/ark%3A/48223/pf0000391104>))
+**Hbo-voorbeeld 2: Lerarenopleiding of Social Work.**<br>Een docent gebruikt AI om voorbeeldfeedback te genereren op drie concept-handelingsplannen. Niet om die feedback direct aan studenten te geven, maar om te onderzoeken welke soort aanwijzingen of valkuilen AI ziet. Daarna bepaalt de docent zelf welke feedback pedagogisch passend is en welke niet. In dit voorbeeld helpt AI dus niet alleen bij toetsontwerp, maar ook bij het aanscherpen van feedback- en begeleidingscriteria. ([unesdoc.unesco.org](<https://unesdoc.unesco.org/ark%3A/48223/pf0000391104>))
 
 <span id="h.ltn6uo1cjzsy"></span>
 
@@ -261,11 +251,11 @@ Hier is mijn concept-werkwijze voor AI bij toetsontwerp: \[plak tekst\]. Geef on
 - Npuls. (2025). Aanpakken voor examencommissies (Handreiking 4). Npuls.
 - Tertiary Education Quality and Standards Agency. (2025). Enacting assessment reform in a time of artificial intelligence. TEQSA.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.t5bk3pbyic33"></span>
 

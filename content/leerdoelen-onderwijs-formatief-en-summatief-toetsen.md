@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Leerdoelen, onderwijs, formatief en summatief toetsen"
-nav_label: "Leerdoelen, onderwijs, formatief en summatief toetsen"
-permalink: "/leerdoelen-onderwijs-formatief-en-summatief-toetsen/index.html"
-order: 4
-icon: "/assets/navigatie/site-thema-3-1.webp"
-topics: [{"href": "#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen", "label": "Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen", "icon": "/assets/navigatie/site-thema-3-1.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#1-waarom-leerdoelen-het-vertrekpunt-moeten-zijn", "label": "1. Waarom leerdoelen het vertrekpunt moeten zijn", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#2-hoe-leerdoelen-veranderen-onder-invloed-van-ai", "label": "2. Hoe leerdoelen veranderen onder invloed van AI", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#3-de-rol-van-onderwijsactiviteiten", "label": "3. De rol van onderwijsactiviteiten", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#4-formatief-toetsen-in-een-ai-rijke-leeromgeving", "label": "4. Formatief toetsen in een AI-rijke leeromgeving", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#5-summatief-toetsen-en-zichtbaar-bewijs-van-beheersing", "label": "5. Summatief toetsen en zichtbaar bewijs van beheersing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#6-de-samenhang-tussen-doelen-onderwijs-en-toetsing", "label": "6. De samenhang tussen doelen, onderwijs en toetsing", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#7-wat-betekent-dit-voor-de-eigen-praktijk", "label": "7. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}]
----
-
 <span id="h.dr2bg0kslpo9"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown" aria-label="Bewerk Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-3-1.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.md" aria-label="Bewerk Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-3-1.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.6bza3xwe5c7x"></span>
 
@@ -212,11 +202,11 @@ Hier is mijn conceptoverzicht van leerdoelen, onderwijs en toetsing: \[plak teks
 - Miao, F., &amp; Cukurova, M. (2024). AI competency framework for teachers. UNESCO.
 - Npuls. (2025, May 27). Visie op toetsing, examinering en AI + handreikingen. Npuls.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.fbostecj06xq"></span>
 

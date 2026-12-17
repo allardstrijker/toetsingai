@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "AI-robuuste summatieve toetsing"
-nav_label: "AI-robuuste summatieve toetsing"
-permalink: "/ai-robuuste-summatieve-toetsing/index.html"
-order: 6
-icon: "/assets/navigatie/site-start-7.webp"
-topics: [{"href": "#thema-5-ai-robuuste-summatieve-toetsing", "label": "Thema 5. AI-robuuste summatieve toetsing", "icon": "/assets/navigatie/site-start-7.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#1-wat-is-sterke-summatieve-toetsing-in-een-tijd-van-ai", "label": "1. Wat is sterke summatieve toetsing in een tijd van AI?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#2-het-belang-van-kennis-en-kennistoetsen", "label": "2. Het belang van kennis en kennistoetsen", "icon": "/assets/navigatie/prompts-basiskennis.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#3-kennistoetsen-en-andere-toetsen-onder-toezicht", "label": "3. Kennistoetsen en andere toetsen onder toezicht", "icon": "/assets/navigatie/prompts-basiskennis.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#4-casustoetsen-als-sterk-alternatief", "label": "4. Casustoetsen als sterk alternatief", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#5-simulaties-en-praktijktoetsen", "label": "5. Simulaties en praktijktoetsen", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#6-verplichte-aanwezigheid-en-actieve-participatie", "label": "6. Verplichte aanwezigheid en actieve participatie", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#7-waarom-mondeling-toetsen-niet-altijd-de-beste-oplossing-is", "label": "7. Waarom mondeling toetsen niet altijd de beste oplossing is", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#8-voorbeelden-van-sterkere-summatieve-toetsing", "label": "8. Voorbeelden van sterkere summatieve toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#9-wat-betekent-dit-voor-de-eigen-praktijk", "label": "9. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}]
----
-
 <span id="h.929znqklpese"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.markdown" aria-label="Bewerk Thema 5. AI-robuuste summatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-7.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.md" aria-label="Bewerk Thema 5. AI-robuuste summatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-7.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.c5usceu5t87k"></span>
 
@@ -231,11 +221,11 @@ Geef twee kleine en drie grotere aanpassingen waardoor mijn summatieve toets ste
 - Npuls. (2025, May 27). Visie op toetsing, examinering en AI + handreikingen. Npuls.
 - Tertiary Education Quality and Standards Agency. (2025). Enacting assessment reform in a time of artificial intelligence. TEQSA.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.8lb7aldfhjw3"></span>
 

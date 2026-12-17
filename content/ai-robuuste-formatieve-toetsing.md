@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "AI-robuuste formatieve toetsing"
-nav_label: "AI-robuuste formatieve toetsing"
-permalink: "/ai-robuuste-formatieve-toetsing/index.html"
-order: 5
-icon: "/assets/navigatie/site-start-6.webp"
-topics: [{"href": "#thema-4-ai-robuuste-formatieve-toetsing", "label": "Thema 4. AI-robuuste formatieve toetsing", "icon": "/assets/navigatie/site-start-6.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#1-wat-is-ai-robuuste-formatieve-toetsing", "label": "1. Wat is AI-robuuste formatieve toetsing?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#2-waarom-formatieve-toetsing-juist-nu-belangrijker-wordt", "label": "2. Waarom formatieve toetsing juist nu belangrijker wordt", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#3-welke-formatieve-activiteiten-werken-goed", "label": "3. Welke formatieve activiteiten werken goed?", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#4-wat-betekent-dit-voor-mbo-en-hbo", "label": "4. Wat betekent dit voor mbo en hbo?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#5-hoe-geef-je-goede-feedback", "label": "5. Hoe geef je goede feedback?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#6-wat-betekent-dit-voor-de-eigen-praktijk", "label": "6. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#bronnenlijst-in-apa-7", "label": "Bronnenlijst in APA 7", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}]
----
-
 <span id="h.aylmh8kor2nk"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.markdown" aria-label="Bewerk Thema 4. AI-robuuste formatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-6.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.md" aria-label="Bewerk Thema 4. AI-robuuste formatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-6.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.alm7m8iz6idj"></span>
 
@@ -228,11 +218,11 @@ Controleer of deze formatieve activiteit goed aansluit op mijn leerdoel en of he
 - Npuls. (2025, May 27). Visie op toetsing, examinering en AI + handreikingen. Npuls.
 - Het volgende thema is Thema 5: AI-robuuste summatieve toetsing.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.v51x05p37vac"></span>
 

@@ -1,0 +1,504 @@
+{
+  "repo": "toetsingai",
+  "pages": [
+    {
+      "id": "startpagina",
+      "title": "AI en Toetsing",
+      "label": "Startpagina",
+      "icon": "assets/navigatie/site-start-1.webp",
+      "topics": [
+        {
+          "href": "#thema-1-basiskennis-ai-voor-docenten",
+          "label": "Thema 1. Basiskennis AI voor docenten",
+          "icon": "assets/navigatie/site-start-3.webp"
+        },
+        {
+          "href": "#thema-2-wat-kan-niet-meer-wat-wel",
+          "label": "Thema 2. Wat kan niet meer, wat wel?",
+          "icon": "assets/navigatie/site-thema-2-1.webp"
+        },
+        {
+          "href": "#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen",
+          "label": "Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen",
+          "icon": "assets/navigatie/site-thema-3-1.webp"
+        },
+        {
+          "href": "#thema-4-ai-robuuste-formatieve-toetsing",
+          "label": "Thema 4. AI-robuuste formatieve toetsing",
+          "icon": "assets/navigatie/site-start-6.webp"
+        },
+        {
+          "href": "#thema-5-ai-robuuste-summatieve-toetsing",
+          "label": "Thema 5. AI-robuuste summatieve toetsing",
+          "icon": "assets/navigatie/site-start-7.webp"
+        },
+        {
+          "href": "#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen",
+          "label": "Thema 6. AI gebruiken om toetsen te ontwerpen",
+          "icon": "assets/navigatie/site-start-8.webp"
+        },
+        {
+          "href": "#thema-7-ai-in-het-curriculum-en-praktische-afspraken",
+          "label": "Thema 7. AI in het curriculum en praktische afspraken",
+          "icon": "assets/navigatie/site-start-9.webp"
+        }
+      ]
+    },
+    {
+      "id": "basiskennis-ai-voor-docenten",
+      "title": "Basiskennis AI voor docenten",
+      "label": "Basiskennis AI voor docenten",
+      "icon": "assets/navigatie/site-start-3.webp",
+      "topics": [
+        {
+          "href": "#thema-1-basiskennis-ai-voor-docenten",
+          "label": "Thema 1. Basiskennis AI voor docenten",
+          "icon": "assets/navigatie/site-start-3.webp"
+        },
+        {
+          "href": "#1-wat-is-generatieve-ai",
+          "label": "1. Wat is generatieve AI?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#2-wat-kan-ai-goed",
+          "label": "2. Wat kan AI goed?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#3-waar-gaat-ai-vaak-mis",
+          "label": "3. Waar gaat AI vaak mis?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#4-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "4. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "wat-kan-niet-meer-wat-wel",
+      "title": "Wat kan niet meer, wat wel?",
+      "label": "Wat kan niet meer, wat wel?",
+      "icon": "assets/navigatie/site-thema-2-1.webp",
+      "topics": [
+        {
+          "href": "#thema-2-wat-kan-niet-meer-wat-wel",
+          "label": "Thema 2. Wat kan niet meer, wat wel?",
+          "icon": "assets/navigatie/site-thema-2-1.webp"
+        },
+        {
+          "href": "#1-waarom-sommige-vertrouwde-toetsvormen-kwetsbaar-zijn",
+          "label": "1. Waarom sommige vertrouwde toetsvormen kwetsbaar zijn",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#2-wat-werkt-nog-wel",
+          "label": "2. Wat werkt nog wel?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#3-drie-ontwerpkeuzes-vermijden-begrenzen-of-integreren",
+          "label": "3. Drie ontwerpkeuzes: vermijden, begrenzen of integreren",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#4-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "4. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#bronnenlijst-in-apa-7",
+          "label": "Bronnenlijst in APA 7",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "leerdoelen-onderwijs-formatief-en-summatief-toetsen",
+      "title": "Leerdoelen, onderwijs, formatief en summatief toetsen",
+      "label": "Leerdoelen, onderwijs, formatief en summatief toetsen",
+      "icon": "assets/navigatie/site-thema-3-1.webp",
+      "topics": [
+        {
+          "href": "#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen",
+          "label": "Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen",
+          "icon": "assets/navigatie/site-thema-3-1.webp"
+        },
+        {
+          "href": "#1-waarom-leerdoelen-het-vertrekpunt-moeten-zijn",
+          "label": "1. Waarom leerdoelen het vertrekpunt moeten zijn",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#2-hoe-leerdoelen-veranderen-onder-invloed-van-ai",
+          "label": "2. Hoe leerdoelen veranderen onder invloed van AI",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#3-de-rol-van-onderwijsactiviteiten",
+          "label": "3. De rol van onderwijsactiviteiten",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#4-formatief-toetsen-in-een-ai-rijke-leeromgeving",
+          "label": "4. Formatief toetsen in een AI-rijke leeromgeving",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#5-summatief-toetsen-en-zichtbaar-bewijs-van-beheersing",
+          "label": "5. Summatief toetsen en zichtbaar bewijs van beheersing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#6-de-samenhang-tussen-doelen-onderwijs-en-toetsing",
+          "label": "6. De samenhang tussen doelen, onderwijs en toetsing",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#7-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "7. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-robuuste-formatieve-toetsing",
+      "title": "AI-robuuste formatieve toetsing",
+      "label": "AI-robuuste formatieve toetsing",
+      "icon": "assets/navigatie/site-start-6.webp",
+      "topics": [
+        {
+          "href": "#thema-4-ai-robuuste-formatieve-toetsing",
+          "label": "Thema 4. AI-robuuste formatieve toetsing",
+          "icon": "assets/navigatie/site-start-6.webp"
+        },
+        {
+          "href": "#1-wat-is-ai-robuuste-formatieve-toetsing",
+          "label": "1. Wat is AI-robuuste formatieve toetsing?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#2-waarom-formatieve-toetsing-juist-nu-belangrijker-wordt",
+          "label": "2. Waarom formatieve toetsing juist nu belangrijker wordt",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#3-welke-formatieve-activiteiten-werken-goed",
+          "label": "3. Welke formatieve activiteiten werken goed?",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#4-wat-betekent-dit-voor-mbo-en-hbo",
+          "label": "4. Wat betekent dit voor mbo en hbo?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#5-hoe-geef-je-goede-feedback",
+          "label": "5. Hoe geef je goede feedback?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#6-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "6. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#bronnenlijst-in-apa-7",
+          "label": "Bronnenlijst in APA 7",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-robuuste-summatieve-toetsing",
+      "title": "AI-robuuste summatieve toetsing",
+      "label": "AI-robuuste summatieve toetsing",
+      "icon": "assets/navigatie/site-start-7.webp",
+      "topics": [
+        {
+          "href": "#thema-5-ai-robuuste-summatieve-toetsing",
+          "label": "Thema 5. AI-robuuste summatieve toetsing",
+          "icon": "assets/navigatie/site-start-7.webp"
+        },
+        {
+          "href": "#1-wat-is-sterke-summatieve-toetsing-in-een-tijd-van-ai",
+          "label": "1. Wat is sterke summatieve toetsing in een tijd van AI?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#2-het-belang-van-kennis-en-kennistoetsen",
+          "label": "2. Het belang van kennis en kennistoetsen",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#3-kennistoetsen-en-andere-toetsen-onder-toezicht",
+          "label": "3. Kennistoetsen en andere toetsen onder toezicht",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#4-casustoetsen-als-sterk-alternatief",
+          "label": "4. Casustoetsen als sterk alternatief",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#5-simulaties-en-praktijktoetsen",
+          "label": "5. Simulaties en praktijktoetsen",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#6-verplichte-aanwezigheid-en-actieve-participatie",
+          "label": "6. Verplichte aanwezigheid en actieve participatie",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#7-waarom-mondeling-toetsen-niet-altijd-de-beste-oplossing-is",
+          "label": "7. Waarom mondeling toetsen niet altijd de beste oplossing is",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#8-voorbeelden-van-sterkere-summatieve-toetsing",
+          "label": "8. Voorbeelden van sterkere summatieve toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#9-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "9. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-gebruiken-om-toetsen-te-ontwerpen",
+      "title": "AI gebruiken om toetsen te ontwerpen",
+      "label": "AI gebruiken om toetsen te ontwerpen",
+      "icon": "assets/navigatie/site-start-8.webp",
+      "topics": [
+        {
+          "href": "#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen",
+          "label": "Thema 6. AI gebruiken om toetsen te ontwerpen",
+          "icon": "assets/navigatie/site-start-8.webp"
+        },
+        {
+          "href": "#1-ai-als-ontwerpassistent-niet-als-vervanger",
+          "label": "1. AI als ontwerpassistent, niet als vervanger",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#2-waarvoor-kan-ai-wel-goed-worden-gebruikt-bij-toetsontwerp",
+          "label": "2. Waarvoor kan AI wél goed worden gebruikt bij toetsontwerp?",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#3-waarvoor-is-ai-minder-geschikt-of-onwenselijk",
+          "label": "3. Waarvoor is AI minder geschikt of onwenselijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#4-een-veilige-en-bruikbare-werkwijze-voor-docenten",
+          "label": "4. Een veilige en bruikbare werkwijze voor docenten",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#5-concrete-voorbeelden-voor-mbo-en-hbo",
+          "label": "5. Concrete voorbeelden voor mbo en hbo",
+          "icon": "assets/navigatie/prompts-voorbeeld.webp"
+        },
+        {
+          "href": "#6-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "6. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "ai-in-het-curriculum-en-praktische-afspraken",
+      "title": "AI in het curriculum en praktische afspraken",
+      "label": "AI in het curriculum en praktische afspraken",
+      "icon": "assets/navigatie/site-start-9.webp",
+      "topics": [
+        {
+          "href": "#thema-7-ai-in-het-curriculum-van-studenten-en-praktische-afspraken-binnen-team-of-opleiding",
+          "label": "Thema 7. AI in het curriculum van studenten en praktische afspraken binnen team of opleiding",
+          "icon": "assets/navigatie/site-start-9.webp"
+        },
+        {
+          "href": "#1-waarom-ai-in-het-curriculum-thuishoort",
+          "label": "1. Waarom AI in het curriculum thuishoort",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#2-welke-ai-kennis-en-vaardigheden-hebben-studenten-nodig",
+          "label": "2. Welke AI-kennis en -vaardigheden hebben studenten nodig?",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#3-hoe-neem-je-dit-op-in-het-curriculum",
+          "label": "3. Hoe neem je dit op in het curriculum?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#4-wat-moet-je-als-team-of-opleiding-praktisch-afspreken",
+          "label": "4. Wat moet je als team of opleiding praktisch afspreken?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#5-wat-leg-je-vast-en-wat-juist-niet",
+          "label": "5. Wat leg je vast, en wat juist niet?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#6-concrete-voorbeelden-voor-mbo-en-hbo",
+          "label": "6. Concrete voorbeelden voor mbo en hbo",
+          "icon": "assets/navigatie/prompts-voorbeeld.webp"
+        },
+        {
+          "href": "#7-wat-betekent-dit-voor-de-eigen-praktijk",
+          "label": "7. Wat betekent dit voor de eigen praktijk?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#toetsing",
+          "label": "Toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-opdracht",
+          "label": "Formatieve opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#ontwikkelingsgerichte-feedbackcriteria",
+          "label": "Ontwikkelingsgerichte feedbackcriteria",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie",
+          "label": "Concrete prompts voor het uitvoeren van de prestatie",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    }
+  ]
+}

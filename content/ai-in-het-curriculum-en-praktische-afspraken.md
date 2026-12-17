@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "AI in het curriculum en praktische afspraken"
-nav_label: "AI in het curriculum en praktische afspraken"
-permalink: "/ai-in-het-curriculum-en-praktische-afspraken/index.html"
-order: 8
-icon: "/assets/navigatie/site-start-9.webp"
-topics: [{"href": "#thema-7-ai-in-het-curriculum-van-studenten-en-praktische-afspraken-binnen-team-of-opleiding", "label": "Thema 7. AI in het curriculum van studenten en praktische afspraken binnen team of opleiding", "icon": "/assets/navigatie/site-start-9.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#1-waarom-ai-in-het-curriculum-thuishoort", "label": "1. Waarom AI in het curriculum thuishoort", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#2-welke-ai-kennis-en-vaardigheden-hebben-studenten-nodig", "label": "2. Welke AI-kennis en -vaardigheden hebben studenten nodig?", "icon": "/assets/navigatie/prompts-basiskennis.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#3-hoe-neem-je-dit-op-in-het-curriculum", "label": "3. Hoe neem je dit op in het curriculum?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#4-wat-moet-je-als-team-of-opleiding-praktisch-afspreken", "label": "4. Wat moet je als team of opleiding praktisch afspreken?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#5-wat-leg-je-vast-en-wat-juist-niet", "label": "5. Wat leg je vast, en wat juist niet?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#6-concrete-voorbeelden-voor-mbo-en-hbo", "label": "6. Concrete voorbeelden voor mbo en hbo", "icon": "/assets/navigatie/prompts-voorbeeld.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#7-wat-betekent-dit-voor-de-eigen-praktijk", "label": "7. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}]
----
-
 <span id="h.pzum6urqicps"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.markdown" aria-label="Bewerk Thema 7. AI in het curriculum van studenten en praktische afspraken binnen team of opleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-9.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.md" aria-label="Bewerk Thema 7. AI in het curriculum van studenten en praktische afspraken binnen team of opleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-9.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.dxwhbdlshm6j"></span>
 
@@ -139,13 +129,13 @@ Wat je beter níét te vaag laat, zijn woorden als “verantwoord gebruik”, �
 
 ### 6. Concrete voorbeelden voor mbo en hbo
 
-**Mbo-voorbeeld 1: Zorg of Welzijn.****<br>**In het curriculum krijgt elke student een korte basismodule over wat generatieve AI is, hoe je output controleert en welke gegevens je nooit invoert. Binnen het vak beroepspraktijkvorming leren studenten vervolgens hoe zij AI wél kunnen gebruiken om een gesprek voor te bereiden of vaktaal te oefenen, maar niet voor het automatisch genereren van stageverslagen. In de teamafspraken staat dat AI-gebruik bij reflectieopdrachten alleen is toegestaan wanneer het duidelijk wordt vermeld en wanneer de student eigen voorbeelden uit de stage gebruikt. Dat combineert basisgeletterdheid met vakspecifieke grenzen. ([Jisc](<https://www.jisc.ac.uk/guides/leading-ai-in-colleges-a-strategic-framework>))
+**Mbo-voorbeeld 1: Zorg of Welzijn.**<br>In het curriculum krijgt elke student een korte basismodule over wat generatieve AI is, hoe je output controleert en welke gegevens je nooit invoert. Binnen het vak beroepspraktijkvorming leren studenten vervolgens hoe zij AI wél kunnen gebruiken om een gesprek voor te bereiden of vaktaal te oefenen, maar niet voor het automatisch genereren van stageverslagen. In de teamafspraken staat dat AI-gebruik bij reflectieopdrachten alleen is toegestaan wanneer het duidelijk wordt vermeld en wanneer de student eigen voorbeelden uit de stage gebruikt. Dat combineert basisgeletterdheid met vakspecifieke grenzen. ([Jisc](<https://www.jisc.ac.uk/guides/leading-ai-in-colleges-a-strategic-framework>))
 
-**Mbo-voorbeeld 2: Techniek of ICT.****<br>**Studenten krijgen algemene AI-awareness in studievaardigheden, maar leren binnen hun opleiding ook hoe AI kan helpen bij foutanalyse, documentatie of het verkennen van oplossingsrichtingen. Tegelijk legt de opleiding vast dat storingsdiagnoses, veiligheidsafwegingen en praktijkuitvoeringen niet zonder meer aan AI mogen worden uitbesteed. Het team spreekt af dat studenten bij bepaalde opdrachten kort moeten toelichten hoe AI is gebruikt en welke controles zij zelf hebben uitgevoerd. Zo wordt AI niet alleen als risico behandeld, maar ook als beroepsrelevante vaardigheid. ([Jisc](<https://www.jisc.ac.uk/guides/leading-ai-in-colleges-a-strategic-framework>))
+**Mbo-voorbeeld 2: Techniek of ICT.**<br>Studenten krijgen algemene AI-awareness in studievaardigheden, maar leren binnen hun opleiding ook hoe AI kan helpen bij foutanalyse, documentatie of het verkennen van oplossingsrichtingen. Tegelijk legt de opleiding vast dat storingsdiagnoses, veiligheidsafwegingen en praktijkuitvoeringen niet zonder meer aan AI mogen worden uitbesteed. Het team spreekt af dat studenten bij bepaalde opdrachten kort moeten toelichten hoe AI is gebruikt en welke controles zij zelf hebben uitgevoerd. Zo wordt AI niet alleen als risico behandeld, maar ook als beroepsrelevante vaardigheid. ([Jisc](<https://www.jisc.ac.uk/guides/leading-ai-in-colleges-a-strategic-framework>))
 
-**Hbo-voorbeeld 1: Bedrijfskunde of Finance.****<br>**De opleiding kiest voor een centrale introductie op AI en integriteit in jaar 1, gevolgd door vakspecifieke toepassingen in latere modules. Studenten leren bijvoorbeeld hoe AI kan helpen bij scenarioverkenning of taalondersteuning, maar ook hoe bias, verkeerde aannames of gebrek aan bronkritiek tot zwakke analyses leiden. In de teamnotitie staat dat bij beleidsanalyses AI wel voor brainstormen mag worden gebruikt, maar dat besliscriteria, onderbouwing en eindafweging door de student zelf moeten worden geformuleerd en verantwoord. ([unesco.org](<https://www.unesco.org/en/articles/ai-competency-framework-students>))
+**Hbo-voorbeeld 1: Bedrijfskunde of Finance.**<br>De opleiding kiest voor een centrale introductie op AI en integriteit in jaar 1, gevolgd door vakspecifieke toepassingen in latere modules. Studenten leren bijvoorbeeld hoe AI kan helpen bij scenarioverkenning of taalondersteuning, maar ook hoe bias, verkeerde aannames of gebrek aan bronkritiek tot zwakke analyses leiden. In de teamnotitie staat dat bij beleidsanalyses AI wel voor brainstormen mag worden gebruikt, maar dat besliscriteria, onderbouwing en eindafweging door de student zelf moeten worden geformuleerd en verantwoord. ([unesco.org](<https://www.unesco.org/en/articles/ai-competency-framework-students>))
 
-**Hbo-voorbeeld 2: Lerarenopleiding of Social Work.****<br>**De opleiding neemt AI-geletterdheid expliciet op in professionele vorming: studenten leren niet alleen hoe zij AI kunnen gebruiken, maar ook hoe zij toekomstige leerlingen, cliënten of collega’s hierover verantwoord kunnen begeleiden. Teamafspraken gaan daarom verder dan alleen “wat mag bij opdrachten”. Ze bevatten ook afspraken over privacy, gevoelige casuïstiek, transparantie naar stagepartners en de plicht om menselijke afweging centraal te houden bij beroepsbeslissingen. Dat sluit direct aan bij UNESCO’s mensgerichte en ethische dimensies en bij het Npuls-referentiekader rond menselijkheid, autonomie en rechtvaardigheid. ([unesco.org](<https://www.unesco.org/en/articles/ai-competency-framework-students>))
+**Hbo-voorbeeld 2: Lerarenopleiding of Social Work.**<br>De opleiding neemt AI-geletterdheid expliciet op in professionele vorming: studenten leren niet alleen hoe zij AI kunnen gebruiken, maar ook hoe zij toekomstige leerlingen, cliënten of collega’s hierover verantwoord kunnen begeleiden. Teamafspraken gaan daarom verder dan alleen “wat mag bij opdrachten”. Ze bevatten ook afspraken over privacy, gevoelige casuïstiek, transparantie naar stagepartners en de plicht om menselijke afweging centraal te houden bij beroepsbeslissingen. Dat sluit direct aan bij UNESCO’s mensgerichte en ethische dimensies en bij het Npuls-referentiekader rond menselijkheid, autonomie en rechtvaardigheid. ([unesco.org](<https://www.unesco.org/en/articles/ai-competency-framework-students>))
 
 <span id="h.4rwsfiphq8h0"></span>
 
@@ -264,11 +254,11 @@ Ik wil met mijn team klein beginnen met AI-afspraken. Geef een voorstel voor 5 b
 - Npuls. (2025). Toetsing en examinering in het tijdperk van AI (Handreiking 1). Npuls.
 - Npuls. (2025). Visie op toetsing en examinering in het tijdperk van AI. Npuls.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.tapu7silzbr9"></span>
 

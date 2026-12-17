@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /404.html
+---
+<script>
+const root="/";
+const paths={"index.html": "startpagina", "basiskennis-ai-voor-docenten/index.html": "basiskennis-ai-voor-docenten", "basiskennis-ai-voor-docenten": "basiskennis-ai-voor-docenten", "wat-kan-niet-meer-wat-wel/index.html": "wat-kan-niet-meer-wat-wel", "wat-kan-niet-meer-wat-wel": "wat-kan-niet-meer-wat-wel", "leerdoelen-onderwijs-formatief-en-summatief-toetsen/index.html": "leerdoelen-onderwijs-formatief-en-summatief-toetsen", "leerdoelen-onderwijs-formatief-en-summatief-toetsen": "leerdoelen-onderwijs-formatief-en-summatief-toetsen", "ai-robuuste-formatieve-toetsing/index.html": "ai-robuuste-formatieve-toetsing", "ai-robuuste-formatieve-toetsing": "ai-robuuste-formatieve-toetsing", "ai-robuuste-summatieve-toetsing/index.html": "ai-robuuste-summatieve-toetsing", "ai-robuuste-summatieve-toetsing": "ai-robuuste-summatieve-toetsing", "ai-gebruiken-om-toetsen-te-ontwerpen/index.html": "ai-gebruiken-om-toetsen-te-ontwerpen", "ai-gebruiken-om-toetsen-te-ontwerpen": "ai-gebruiken-om-toetsen-te-ontwerpen", "ai-in-het-curriculum-en-praktische-afspraken/index.html": "ai-in-het-curriculum-en-praktische-afspraken", "ai-in-het-curriculum-en-praktische-afspraken": "ai-in-het-curriculum-en-praktische-afspraken", "homepage/index.html": "startpagina", "homepage": "startpagina"};
+const path=decodeURIComponent(location.pathname.slice(root.length)).replace(/\/$/,'');
+if(Object.hasOwn(paths,path))location.replace(root+'?pagina='+encodeURIComponent(paths[path])+location.hash);
+</script>
+<p>Pagina niet gevonden. <a href="/">Naar de startpagina</a></p>

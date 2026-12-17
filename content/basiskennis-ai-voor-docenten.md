@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Basiskennis AI voor docenten"
-nav_label: "Basiskennis AI voor docenten"
-permalink: "/basiskennis-ai-voor-docenten/index.html"
-order: 2
-icon: "/assets/navigatie/site-start-3.webp"
-topics: [{"href": "#thema-1-basiskennis-ai-voor-docenten", "label": "Thema 1. Basiskennis AI voor docenten", "icon": "/assets/navigatie/site-start-3.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#1-wat-is-generatieve-ai", "label": "1. Wat is generatieve AI?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#2-wat-kan-ai-goed", "label": "2. Wat kan AI goed?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#3-waar-gaat-ai-vaak-mis", "label": "3. Waar gaat AI vaak mis?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#4-wat-betekent-dit-voor-de-eigen-praktijk", "label": "4. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}]
----
-
 <span id="h.aqmf44mpzrm9"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.markdown" aria-label="Bewerk Thema 1. Basiskennis AI voor docenten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-3.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.md" aria-label="Bewerk Thema 1. Basiskennis AI voor docenten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-3.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.js1tr2m8nqt9"></span>
 
@@ -186,11 +176,11 @@ Hier is mijn concept voor een AI-startscan. Herschrijf deze niet volledig, maar 
 - European Commission, Directorate-General for Education, Youth, Sport and Culture. (2022). Ethical guidelines on the use of artificial intelligence (AI) and data in teaching and learning for educators. Publications Office of the European Union.
 - Miao, F., &amp; Cukurova, M. (2024). AI competency framework for teachers. UNESCO.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-1-2.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-1-2.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.yv7m6jjnofjj"></span>
 

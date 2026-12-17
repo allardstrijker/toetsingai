@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Wat kan niet meer, wat wel?"
-nav_label: "Wat kan niet meer, wat wel?"
-permalink: "/wat-kan-niet-meer-wat-wel/index.html"
-order: 3
-icon: "/assets/navigatie/site-thema-2-1.webp"
-topics: [{"href": "#thema-2-wat-kan-niet-meer-wat-wel", "label": "Thema 2. Wat kan niet meer, wat wel?", "icon": "/assets/navigatie/site-thema-2-1.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#1-waarom-sommige-vertrouwde-toetsvormen-kwetsbaar-zijn", "label": "1. Waarom sommige vertrouwde toetsvormen kwetsbaar zijn", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#2-wat-werkt-nog-wel", "label": "2. Wat werkt nog wel?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#3-drie-ontwerpkeuzes-vermijden-begrenzen-of-integreren", "label": "3. Drie ontwerpkeuzes: vermijden, begrenzen of integreren", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#4-wat-betekent-dit-voor-de-eigen-praktijk", "label": "4. Wat betekent dit voor de eigen praktijk?", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#toetsing", "label": "Toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#formatieve-opdracht", "label": "Formatieve opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#ontwikkelingsgerichte-feedbackcriteria", "label": "Ontwikkelingsgerichte feedbackcriteria", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#concrete-prompts-voor-het-uitvoeren-van-de-prestatie", "label": "Concrete prompts voor het uitvoeren van de prestatie", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#bronnenlijst-in-apa-7", "label": "Bronnenlijst in APA 7", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}]
----
-
 <span id="h.euj4vmegre4h"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.markdown" aria-label="Bewerk Thema 2. Wat kan niet meer, wat wel? in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-2-1.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.md" aria-label="Bewerk Thema 2. Wat kan niet meer, wat wel? in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-2-1.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.j3zd1z92d2vt"></span>
 
@@ -202,11 +192,11 @@ Maak een korte conceptinstructie voor studenten bij deze toets: wat mogen zij we
 - Beekman, K., Draaijer, S., Beckers, J., Schagen, E., &amp; Hofman, I. (2025b). Toetsing en examinering in het tijdperk van AI (Handreiking 1). Npuls.
 - Npuls. (2025, May 27). Visie op toetsing, examinering en AI + handreikingen. Npuls.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.mizo3qxkvxw0"></span>
 

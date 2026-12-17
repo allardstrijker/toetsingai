@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "AI en Toetsing"
-nav_label: "Startpagina"
-permalink: "/index.html"
-order: 1
-icon: "/assets/navigatie/site-start-1.webp"
-topics: [{"href": "#thema-1-basiskennis-ai-voor-docenten", "label": "Thema 1. Basiskennis AI voor docenten", "icon": "/assets/navigatie/site-start-3.webp", "source": "content/basiskennis-ai-voor-docenten.markdown"}, {"href": "#thema-2-wat-kan-niet-meer-wat-wel", "label": "Thema 2. Wat kan niet meer, wat wel?", "icon": "/assets/navigatie/site-thema-2-1.webp", "source": "content/wat-kan-niet-meer-wat-wel.markdown"}, {"href": "#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen", "label": "Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen", "icon": "/assets/navigatie/site-thema-3-1.webp", "source": "content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown"}, {"href": "#thema-4-ai-robuuste-formatieve-toetsing", "label": "Thema 4. AI-robuuste formatieve toetsing", "icon": "/assets/navigatie/site-start-6.webp", "source": "content/ai-robuuste-formatieve-toetsing.markdown"}, {"href": "#thema-5-ai-robuuste-summatieve-toetsing", "label": "Thema 5. AI-robuuste summatieve toetsing", "icon": "/assets/navigatie/site-start-7.webp", "source": "content/ai-robuuste-summatieve-toetsing.markdown"}, {"href": "#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen", "label": "Thema 6. AI gebruiken om toetsen te ontwerpen", "icon": "/assets/navigatie/site-start-8.webp", "source": "content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown"}, {"href": "#thema-7-ai-in-het-curriculum-en-praktische-afspraken", "label": "Thema 7. AI in het curriculum en praktische afspraken", "icon": "/assets/navigatie/site-start-9.webp", "source": "content/ai-in-het-curriculum-en-praktische-afspraken.markdown"}]
----
-
 <span id="h.ziiv6ovyuomu"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.markdown" aria-label="Bewerk Introductie in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-1.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.md" aria-label="Bewerk Introductie in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-1.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.7e8znyifoj3"></span>
 
@@ -30,11 +20,11 @@ De cursus is opgezet als een thematische online module. Dat betekent dat teams o
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.markdown" aria-label="Bewerk Leerresultaten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-2.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.md" aria-label="Bewerk Leerresultaten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-2.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.mr94ugc3mzl8"></span>
 
@@ -52,15 +42,15 @@ Verder kan de deelnemer formatieve activiteiten ontwerpen waarin studenten AI ve
 
 ## Inhoud {#inhoud}
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.markdown" aria-label="Bewerk Thema 1. Basiskennis AI voor docenten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-3.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/basiskennis-ai-voor-docenten.md" aria-label="Bewerk Thema 1. Basiskennis AI voor docenten in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-3.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.tdfwywin99tf"></span>
 
-### [Thema 1. Basiskennis AI voor docenten](<basiskennis-ai-voor-docenten/>) {#thema-1-basiskennis-ai-voor-docenten}
+### [Thema 1. Basiskennis AI voor docenten](<?pagina=basiskennis-ai-voor-docenten>) {#thema-1-basiskennis-ai-voor-docenten}
 
 In dit thema maken deelnemers op een toegankelijke manier kennis met generatieve AI. Ze leren wat AI is, wat het verschil is tussen zoeken, samenvatten, genereren en beoordelen, en waarom AI-uitvoer overtuigend kan klinken zonder altijd correct of volledig te zijn. Ook wordt besproken waarom docenten en studenten basiskennis nodig hebben om AI kritisch, veilig en doelgericht te gebruiken. Deze opbouw sluit aan bij zowel de Europese richtlijnen voor docenten als het UNESCO-kader voor AI-bekwaamheid van leraren (European Commission, 2022; Miao &amp; Cukurova, 2024). ([Publications Office of the EU](<https://op.europa.eu/en/publication-detail/-/publication/d81a0d54-5348-11ed-92ed-01aa75ed71a1/language-en>))
 
@@ -70,15 +60,15 @@ In dit thema maken deelnemers op een toegankelijke manier kennis met generatieve
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.markdown" aria-label="Bewerk Thema 2. Wat kan niet meer, wat wel? in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-4.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/wat-kan-niet-meer-wat-wel.md" aria-label="Bewerk Thema 2. Wat kan niet meer, wat wel? in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-4.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.mf1efe7zsc3w"></span>
 
-### [Thema 2. Wat kan niet meer, wat wel?](<wat-kan-niet-meer-wat-wel/>) {#thema-2-wat-kan-niet-meer-wat-wel}
+### [Thema 2. Wat kan niet meer, wat wel?](<?pagina=wat-kan-niet-meer-wat-wel>) {#thema-2-wat-kan-niet-meer-wat-wel}
 
 In dit thema analyseren deelnemers welke toetsvormen door AI kwetsbaarder zijn geworden. Daarbij gaat het bijvoorbeeld om generieke thuisopdrachten, standaard reflectieverslagen of bekende theorie-opdrachten die een AI-systeem gemakkelijk kan uitwerken. Daartegenover staan sterkere vormen van toetsing, zoals opdrachten met lokale context, beroepsproducten met mondelinge toelichting, praktijksimulaties, werkplekopdrachten of toetsing in meerdere stappen. Deelnemers leren ook waarom achteraf detecteren van AI-gebruik geen stevige basis vormt voor valide beoordeling en waarom herontwerp van toetsing meer oplevert dan controle achteraf (Beekman et al., 2025b; Npuls, 2025). ([npuls.nl](<https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf>))
 
@@ -88,15 +78,15 @@ In dit thema analyseren deelnemers welke toetsvormen door AI kwetsbaarder zijn g
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.markdown" aria-label="Bewerk Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-5.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/leerdoelen-onderwijs-formatief-en-summatief-toetsen.md" aria-label="Bewerk Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-5.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.1e0i5fl99j0o"></span>
 
-### [Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen](<leerdoelen-onderwijs-formatief-en-summatief-toetsen/>) {#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen}
+### [Thema 3. Leerdoelen, onderwijs, formatief en summatief toetsen](<?pagina=leerdoelen-onderwijs-formatief-en-summatief-toetsen>) {#thema-3-leerdoelen-onderwijs-formatief-en-summatief-toetsen}
 
 In dit thema leren deelnemers opnieuw kijken naar de samenhang tussen leerdoelen, onderwijsactiviteiten en toetsing. Niet de tool staat centraal, maar de vraag welk bewijs nodig is om te kunnen zeggen dat een student iets beheerst. Op basis daarvan kiest de docent of AI in een bepaalde taak vermeden wordt, bewust wordt begrensd, of juist expliciet mag worden ingezet. Deze manier van redeneren sluit aan bij de Npuls-benadering van constructieve afstemming en bij de driedeling van Jisc: avoid, outrun of embrace (Attewell, 2024; Beekman et al., 2025b). ([Jisc](<https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace>))
 
@@ -108,15 +98,15 @@ Ook wordt in dit thema het verschil uitgewerkt tussen formatief toetsen en summa
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.markdown" aria-label="Bewerk Thema 4. AI-robuuste formatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-6.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-formatieve-toetsing.md" aria-label="Bewerk Thema 4. AI-robuuste formatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-6.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.5gkagr50zey2"></span>
 
-### [Thema 4. AI-robuuste formatieve toetsing](<ai-robuuste-formatieve-toetsing/>) {#thema-4-ai-robuuste-formatieve-toetsing}
+### [Thema 4. AI-robuuste formatieve toetsing](<?pagina=ai-robuuste-formatieve-toetsing>) {#thema-4-ai-robuuste-formatieve-toetsing}
 
 In dit thema ontwerpen deelnemers leeractiviteiten waarin AI een hulpmiddel mag zijn zonder het denken van de student volledig over te nemen. Voorbeelden zijn het vergelijken van meerdere AI-antwoorden, het verbeteren van een door AI gegenereerde tekst, het bijhouden van een promptlog, of het reflecteren op wat wel en niet bruikbaar was in AI-uitvoer. Het doel is dat studenten leren beoordelen, selecteren en verantwoorden, in plaats van alleen uitkomsten over te nemen. Dit sluit aan bij de Npuls-handreiking over AI-gedreven toetstaken, waarin kritisch gebruik en zicht op het leerproces centraal staan (Beekman et al., 2025a). ([npuls.nl](<https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf>))
 
@@ -126,15 +116,15 @@ In dit thema ontwerpen deelnemers leeractiviteiten waarin AI een hulpmiddel mag 
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.markdown" aria-label="Bewerk Thema 5. AI-robuuste summatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-7.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-robuuste-summatieve-toetsing.md" aria-label="Bewerk Thema 5. AI-robuuste summatieve toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-7.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.22eb5r26gofp"></span>
 
-### [Thema 5. AI-robuuste summatieve toetsing](<ai-robuuste-summatieve-toetsing/>) {#thema-5-ai-robuuste-summatieve-toetsing}
+### [Thema 5. AI-robuuste summatieve toetsing](<?pagina=ai-robuuste-summatieve-toetsing>) {#thema-5-ai-robuuste-summatieve-toetsing}
 
 In dit thema leren deelnemers summatieve toetsing zo vorm te geven dat individuele beheersing zichtbaar blijft. Er wordt gewerkt met concrete oplossingen, zoals een product met mondelinge verdediging, een praktijkopdracht met observatie, een casus met lokale of actuele gegevens, een dossier met tussenstappen, of een beveiligd moment voor kernkennis in combinatie met een open beroepsopdracht. De nadruk ligt op het combineren van toetsvormen, zodat de beoordeling niet afhankelijk wordt van één tekstproduct of één thuisopdracht (Beekman et al., 2025b; Npuls, 2025). ([npuls.nl](<https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf>))
 
@@ -144,15 +134,15 @@ In dit thema leren deelnemers summatieve toetsing zo vorm te geven dat individue
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.markdown" aria-label="Bewerk Thema 6. AI gebruiken om toetsen te ontwerpen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-8.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-gebruiken-om-toetsen-te-ontwerpen.md" aria-label="Bewerk Thema 6. AI gebruiken om toetsen te ontwerpen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-8.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.3ryzmwtwo5ql"></span>
 
-### [Thema 6. AI gebruiken om toetsen te ontwerpen](<ai-gebruiken-om-toetsen-te-ontwerpen/>) {#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen}
+### [Thema 6. AI gebruiken om toetsen te ontwerpen](<?pagina=ai-gebruiken-om-toetsen-te-ontwerpen>) {#thema-6-ai-gebruiken-om-toetsen-te-ontwerpen}
 
 In dit thema gebruiken deelnemers AI als ontwerpassistent. Zij leren AI inzetten om toetsvragen te variëren, casussen te genereren, concept-rubrics op te stellen en voorbeeldantwoorden kritisch te laten vergelijken. Tegelijk wordt benadrukt dat de docent verantwoordelijk blijft voor de kwaliteit van de toets: sluit de taak aan op het leerdoel, klopt het niveau, is de formulering eerlijk en is de opdracht nog betekenisvol wanneer studenten AI tot hun beschikking hebben? Deze manier van werken past bij de praktische aanpak uit de Npuls-handreikingen en bij de Europese richtlijnen over kritisch en verantwoord gebruik van AI en data in onderwijs (Beekman et al., 2025a; European Commission, 2022). ([npuls.nl](<https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf>))
 
@@ -164,15 +154,15 @@ Ook komen in dit thema eenvoudige maar belangrijke randvoorwaarden aan bod: gebr
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.markdown" aria-label="Bewerk Thema 7. AI in het curriculum en praktische afspraken in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-9.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/ai-in-het-curriculum-en-praktische-afspraken.md" aria-label="Bewerk Thema 7. AI in het curriculum en praktische afspraken in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-9.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.jwtl4ogkq7wm"></span>
 
-### [Thema 7. AI in het curriculum en praktische afspraken](<ai-in-het-curriculum-en-praktische-afspraken/>) {#thema-7-ai-in-het-curriculum-en-praktische-afspraken}
+### [Thema 7. AI in het curriculum en praktische afspraken](<?pagina=ai-in-het-curriculum-en-praktische-afspraken>) {#thema-7-ai-in-het-curriculum-en-praktische-afspraken}
 
 In dit thema staat centraal welke AI-kennis en -vaardigheden studenten nodig hebben in hun opleiding en toekomstige beroep. Denk aan basiskennis van generatieve AI, kritisch beoordelen van output, transparant omgaan met AI-gebruik, en weten wanneer menselijk oordeel noodzakelijk blijft. UNESCO positioneert deze competenties nadrukkelijk als onderdeel van toekomstbestendig onderwijs en professionele ontwikkeling van docenten (Miao &amp; Cukurova, 2024). ([unesdoc.unesco.org](<https://unesdoc.unesco.org/ark%3A/48223/pf0000391104>))
 
@@ -184,11 +174,11 @@ Daarnaast formuleren deelnemers praktische afspraken voor hun team of opleiding.
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.markdown" aria-label="Bewerk Toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-10.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.md" aria-label="Bewerk Toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-10.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.x9ijxste9btj"></span>
 
@@ -206,11 +196,11 @@ De eindbeoordeling richt zich op de samenhang tussen leerdoelen, onderwijs en to
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.markdown" aria-label="Bewerk Bronnen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-11.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.md" aria-label="Bewerk Bronnen in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-11.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.cgkfibu8ot4c"></span>
 
@@ -227,11 +217,11 @@ De eindbeoordeling richt zich op de samenhang tussen leerdoelen, onderwijs en to
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.markdown" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/toetsingai/blob/main/content/startpagina.md" aria-label="Bewerk COLOFON en disclaimer in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/start-12.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.j8oks33xhvr7"></span>
 

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cursus AI en Toetsing voor docenten in het mbo en hbo.">
+  <title>Wat kan niet meer, wat wel? | AI en Toetsing</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#hoofdinhoud">Direct naar de inhoud</a>
+  <header class="site-header">
+    <div class="brand">
+      <button class="button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="true" hidden>Menu</button>
+      <div>
+        <a href="../index.html">AI en Toetsing</a>
+        <p>Cursus voor docenten in het mbo en hbo</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="workspace" id="workspace">
+    <aside class="column sidebar" id="sidebar">
+      <div class="sidebar-controls" id="search-controls" hidden>
+        <div class="search">
+          <input type="search" id="search" aria-label="Zoek een thema" placeholder="Zoek een thema">
+          <button class="button" id="clear-search" type="button">Wis</button>
+        </div>
+        <p class="search-status" id="search-status" role="status" hidden></p>
+      </div>
+      <nav class="tag-group" aria-labelledby="menu-title">
+        <h2 id="menu-title">Thema’s</h2>
+        <ul class="compact-list">
+<li data-page><a href="../index.html">Startpagina</a></li>
+<li data-page><a href="../basiskennis-ai-voor-docenten/">Basiskennis AI voor docenten</a></li>
+<li data-page><a href="../wat-kan-niet-meer-wat-wel/" aria-current="page">Wat kan niet meer, wat wel?</a></li>
+<li data-page><a href="../leerdoelen-onderwijs-formatief-en-summatief-toetsen/">Leerdoelen, onderwijs, formatief en summatief toetsen</a></li>
+<li data-page><a href="../ai-robuuste-formatieve-toetsing/">AI-robuuste formatieve toetsing</a></li>
+<li data-page><a href="../ai-robuuste-summatieve-toetsing/">AI-robuuste summatieve toetsing</a></li>
+<li data-page><a href="../ai-gebruiken-om-toetsen-te-ontwerpen/">AI gebruiken om toetsen te ontwerpen</a></li>
+<li data-page><a href="../ai-in-het-curriculum-en-praktische-afspraken/">AI in het curriculum en praktische afspraken</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="column" id="hoofdinhoud" tabindex="-1">
+      <div class="detail-header">
+        <h1>Wat kan niet meer, wat wel?</h1>
+        <nav class="page-actions" aria-label="Volgorde van de thema’s"><a class="button" rel="prev" href="../basiskennis-ai-voor-docenten/">Vorige</a> <a class="button" rel="next" href="../leerdoelen-onderwijs-formatief-en-summatief-toetsen/">Volgende</a></nav>
+      </div>
+      <details class="tag-group mobile-toc">
+        <summary>Op deze pagina</summary>
+        <nav aria-label="Inhoudsopgave">
+          <ul class="compact-list">
+<li class="toc-h2"><a href="#thema-2-wat-kan-niet-meer-wat-wel">Thema 2. Wat kan niet meer, wat wel?</a></li>
+<li class="toc-h3"><a href="#introductie">Introductie</a></li>
+<li class="toc-h3"><a href="#leerresultaten">Leerresultaten</a></li>
+<li class="toc-h3"><a href="#prestatie">Prestatie</a></li>
+<li class="toc-h3"><a href="#prestatie-indicatoren">Prestatie-indicatoren</a></li>
+<li class="toc-h2"><a href="#inhoud">Inhoud</a></li>
+<li class="toc-h2"><a href="#toetsing">Toetsing</a></li>
+<li class="toc-h3"><a href="#formatieve-opdracht">Formatieve opdracht</a></li>
+<li class="toc-h3"><a href="#ontwikkelingsgerichte-feedbackcriteria">Ontwikkelingsgerichte feedbackcriteria</a></li>
+<li class="toc-h2"><a href="#concrete-prompts-voor-het-uitvoeren-van-de-prestatie">Concrete prompts voor het uitvoeren van de prestatie</a></li>
+<li class="toc-h2"><a href="#bronnenlijst-in-apa-7">Bronnenlijst in APA 7</a></li>
+<li class="toc-h2"><a href="#colofon-en-disclaimer">COLOFON en disclaimer</a></li>
+<li class="toc-h3"><a href="#promptverantwoording">Promptverantwoording</a></li>
+          </ul>
+        </nav>
+      </details>
+      <article class="panel content">
+<div class="content-section">
+<span id="h.euj4vmegre4h"></span>
+</div>
+<div class="content-section">
+<figure class="theme-figure"><img src="../assets/thema-2-1.webp" width="277" height="272" alt=""></figure>
+<span id="h.j3zd1z92d2vt"></span>
+<h2 id="thema-2-wat-kan-niet-meer-wat-wel">Thema 2. Wat kan niet meer, wat wel?</h2>
+<span id="h.wo94fse68oxd"></span>
+<h3 id="introductie">Introductie</h3>
+<p>Veel docenten merken dat sommige vertrouwde opdrachten door generatieve AI minder bruikbaar zijn geworden als enig bewijs van wat een student zelf kent en kan. Dat betekent niet dat alles “niet meer kan”, maar wel dat een aantal toetsvormen niet meer vanzelfsprekend sterk genoeg is. Vooral opdrachten die generiek, voorspelbaar en volledig thuis uitvoerbaar zijn, kunnen nu vaak met AI behoorlijk worden ingevuld zonder dat duidelijk wordt hoeveel begrip of vaardigheid de student zelf heeft opgebouwd. Recente handreikingen van Npuls benadrukken daarom dat toetsing opnieuw moet worden bekeken vanuit leerdoelen, toetskwaliteit en zichtbaar leren, in plaats van alleen vanuit controle achteraf (Beekman et al., 2025b; Npuls, 2025). (<a href="https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf">Npuls</a>)</p>
+<p>Tegelijk is het beeld niet somber. Er zijn nog steeds veel toetsvormen die goed werken, zeker wanneer een docent bewust kiest voor een passende combinatie van opdracht, context, begeleiding en verificatie. Jisc beschrijft daarbij drie bruikbare richtingen: AI vermijden in bepaalde toetsmomenten, toetsvormen ontwerpen die minder gemakkelijk door AI zijn over te nemen, of AI juist bewust integreren als onderdeel van het leren. Npuls sluit daarbij aan en maakt duidelijk dat het doel niet is om toetsing “AI-proof” te maken, maar om toetsing eerlijk, valide en leerdoelgericht te houden in een onderwijspraktijk waarin AI normaal is geworden (Attewell, 2024; Beekman et al., 2025a). (<a href="https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace">Jisc</a>)</p>
+<p>In dit thema leren deelnemers dus niet alleen welke toetsvormen kwetsbaar zijn, maar vooral waarom dat zo is en hoe zij sterkere alternatieven kunnen ontwerpen voor mbo en hbo. Het thema helpt docenten om realistische keuzes te maken in hun eigen praktijk, zonder te vervallen in simplistische oplossingen zoals “alles mondeling” of “alles verbieden” (Attewell, 2024; Beekman et al., 2025b). (<a href="https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace">Jisc</a>)</p>
+<span id="h.contbxcte9sa"></span>
+<h3 id="leerresultaten">Leerresultaten</h3>
+<p>Na afloop van dit thema kan de deelnemer:</p>
+<ul><li><p>uitleggen waarom sommige bestaande toetsvormen door generatieve AI kwetsbaarder zijn geworden;</p></li><li><p>benoemen welke kenmerken een toets kwetsbaar maken;</p></li><li><p>voorbeelden geven van toetsvormen die in een AI-rijke context sterker blijven werken;</p></li><li><p>onderscheid maken tussen AI vermijden, AI begrenzen en AI integreren;</p></li><li><p>een bestaande toets uit de eigen praktijk analyseren op kwetsbaarheid en verbetermogelijkheden.</p></li></ul>
+<span id="h.6ilbrj2ae8w8"></span>
+<h3 id="prestatie">Prestatie</h3>
+<p>De deelnemer maakt een AI-kwetsbaarheidsanalyse van één bestaande toets uit de eigen onderwijspraktijk.</p>
+<span id="h.mr1ctn25l6p8"></span>
+<h3 id="prestatie-indicatoren">Prestatie-indicatoren</h3>
+<p>De AI-kwetsbaarheidsanalyse is voldoende wanneer de deelnemer:</p>
+<ul><li><p>één bestaande toets duidelijk beschrijft;</p></li><li><p>benoemt welke onderdelen van die toets kwetsbaar zijn voor generatieve AI;</p></li><li><p>uitlegt waarom die onderdelen kwetsbaar zijn;</p></li><li><p>minimaal twee onderdelen aanwijst die bruikbaar kunnen blijven;</p></li><li><p>per onderdeel een beargumenteerde keuze maakt: behouden, aanpassen of vervangen;</p></li><li><p>ten minste twee concrete verbeteringen formuleert die passen bij de eigen mbo- of hbo-context.</p></li></ul>
+<span id="h.nq8x7xfb33lg"></span>
+<h2 id="inhoud">Inhoud</h2>
+<span id="h.51ykdtowomjw"></span>
+<h3 id="1-waarom-sommige-vertrouwde-toetsvormen-kwetsbaar-zijn">1. Waarom sommige vertrouwde toetsvormen kwetsbaar zijn</h3>
+<p>Niet elke toets is ineens onbruikbaar geworden, maar sommige vormen zijn wel minder sterk als ze volledig leunen op een product dat thuis, individueel en zonder zicht op het proces wordt gemaakt. Denk aan een generiek essay, een standaard reflectieverslag, een samenvatting van theorie of een thuisopdracht met voorspelbare vragen. Zulke opdrachten zijn vaak relatief gemakkelijk door AI te ondersteunen of zelfs grotendeels te genereren. Het probleem is dan niet alleen dat een student AI kan gebruiken, maar vooral dat de docent onvoldoende kan zien welk deel van de prestatie echt van de student zelf komt. Npuls beschrijft daarom dat AI het leren van studenten niet volledig mag overnemen en dat onderwijskwaliteit en toetsintegriteit behouden moeten blijven (Beekman et al., 2025b). (<a href="https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf">Npuls</a>)</p>
+<p>Voor mbo-docenten kan dit bijvoorbeeld spelen bij een standaard reflectieverslag over stage-ervaringen, zeker als de opdracht algemeen geformuleerd is. Voor hbo-docenten speelt hetzelfde bij een generieke analyseopdracht of thuisessay over een bekend onderwerp. In beide gevallen kan de tekst overtuigend ogen, terwijl niet goed zichtbaar is of de student echt begrijpt wat hij of zij inlevert. Dat is precies waarom “een nette tekst” niet meer automatisch gelijkstaat aan een sterke toetsprestatie (Beekman et al., 2025b; Npuls, 2025). (<a href="https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf">Npuls</a>)</p>
+<span id="h.p1dugs9ma36z"></span>
+<h3 id="2-wat-werkt-nog-wel">2. Wat werkt nog wel?</h3>
+<p>Sterker blijven toetsvormen waarin de student iets moet laten zien dat moeilijker los te koppelen is van de eigen denkwijze, context of uitvoering. Dat kan bijvoorbeeld een praktijksimulatie zijn, een beroepshandeling met observatie, een mondelinge toelichting, een product met tussentijdse feedbackmomenten, een lokale casus of een opdracht waarin de student keuzes moet verantwoorden op basis van eigen waarnemingen, actuele context of concreet verzamelde gegevens. Jisc noemt hierbij onder meer gecontroleerde afnames, video-inzendingen en mondelinge vormen wanneer AI juist even niet beschikbaar moet zijn, maar ook authentieke taken waarin AI bewust een rol kan krijgen (Attewell, 2024). (<a href="https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace">Jisc</a>)</p>
+<p>Voor mbo kan een sterk alternatief bijvoorbeeld zijn: een student voert een handeling uit in een gesimuleerde praktijksituatie en licht daarna mondeling toe waarom bepaalde keuzes zijn gemaakt. Voor hbo kan dat een beroepsproduct zijn met een korte verdediging, een lokaal praktijkonderzoek met eigen data, of een ontwerpopdracht in meerdere fasen. Zulke toetsvormen geven niet automatisch volledige zekerheid, maar ze maken het wel veel makkelijker om individuele beheersing zichtbaar te krijgen dan een enkel thuis geschreven document (Beekman et al., 2025a, 2025b). (<a href="https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf">Npuls</a>)</p>
+<span id="h.715bd2ckyht8"></span>
+<h3 id="3-drie-ontwerpkeuzes-vermijden-begrenzen-of-integreren">3. Drie ontwerpkeuzes: vermijden, begrenzen of integreren</h3>
+<p>Een bruikbare manier om naar toetsing te kijken is de driedeling van Jisc: avoid, outrun, embrace. In deze cursus vertalen we dat naar drie eenvoudige docentkeuzes. De eerste keuze is AI vermijden: je kiest dan voor een toetsmoment waarbij AI niet beschikbaar is of geen rol speelt, bijvoorbeeld in een begeleide setting, een mondeling gesprek of een live uitvoering. De tweede keuze is AI begrenzen: je ontwerpt de taak zo dat generatieve AI minder makkelijk het kernwerk kan overnemen, bijvoorbeeld door te werken met lokale context, fysieke uitvoering, tussenproducten of actuele gegevens. De derde keuze is AI integreren: je laat AI bewust toe als hulpmiddel of gesprekspartner en maakt vervolgens deel van de beoordeling hoe kritisch en verantwoord de student daarmee omgaat (Attewell, 2024). (<a href="https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace">Jisc</a>)</p>
+<p>Geen van deze drie keuzes is altijd de beste. Jisc benadrukt juist dat er geen oplossing is die voor alle vakken en opleidingen werkt. De keuze hangt af van het leerdoel, het niveau van de student, de beroepscontext en de vraag welk bewijs je echt nodig hebt. Npuls sluit daarbij aan: AI-integratie mag nooit een doel op zich zijn, maar moet altijd ten dienste staan van het leerdoel en de kwaliteit van toetsing (Attewell, 2024; Beekman et al., 2025a). (<a href="https://www.jisc.ac.uk/blog/exploring-ai-and-assessment-avoid-outrun-or-embrace">Jisc</a>)</p>
+<span id="h.iuhxxgxedk4r"></span>
+<h3 id="4-wat-betekent-dit-voor-de-eigen-praktijk">4. Wat betekent dit voor de eigen praktijk?</h3>
+<p>Voor de eigen praktijk betekent dit dat docenten niet moeten vragen: “Welke toets is nog helemaal veilig voor AI?” Een sterkere vraag is: “Welk bewijs wil ik van mijn student zien, en onder welke AI-condities moet dat gebeuren?” Dat is een kleine verschuiving in formulering, maar een grote verschuiving in denken. De focus gaat dan niet meer alleen naar de tool, maar naar het soort leren en het soort bewijs dat telt (Beekman et al., 2025a, 2025b). (<a href="https://www.npuls.nl/_assets/2043ac7a-ae49-472e-9024-0f01745b2caa/Npuls-Handreiking-3-AI-B5.pdf">Npuls</a>)</p>
+<p>In mbo-onderwijs zal dat vaak betekenen dat sterker wordt aangesloten bij beroepshandelingen, werkprocessen, observaties en korte toelichtingen. In hbo-onderwijs zal vaker gekeken worden naar beroepsproducten, professionele afwegingen, ontwerpprocessen en mondelinge verdediging. In beide sectoren helpt het om toetsen minder generiek, minder voorspelbaar en minder volledig “eindproductgericht” te maken. Ook helpt het om studenten vooraf duidelijk te vertellen wat wel en niet mag met AI, zodat toetsing niet alleen eerlijker wordt, maar ook transparanter (Beekman et al., 2025b; Npuls, 2025). (<a href="https://www.npuls.nl/_assets/d38d826e-7087-4adc-9613-abcb5bb41548/Npuls-Handreiking-1-AI-B5.pdf">Npuls</a>)</p>
+<span id="h.5cu1rl9y7qd5"></span>
+<h2 id="toetsing">Toetsing</h2>
+<span id="h.jg3xmtmlslry"></span>
+<h3 id="formatieve-opdracht">Formatieve opdracht</h3>
+<p>Maak een AI-kwetsbaarheidsanalyse van één bestaande toets uit jouw eigen onderwijscontext van ongeveer 1 tot 2 pagina’s.</p>
+<p>Beantwoord daarin deze vijf vragen:</p>
+<ol><li><p>Welke toets analyseer je?</p></li><li><p>Welke onderdelen van deze toets zijn kwetsbaar voor generatieve AI?</p></li><li><p>Welke onderdelen zijn nog bruikbaar of sterk?</p></li><li><p>Welke keuze maak je per onderdeel: behouden, aanpassen of vervangen?</p></li><li><p>Welke twee concrete verbeteringen zou jij als eerste doorvoeren?</p></li></ol>
+<span id="h.nalyelyqla0"></span>
+<h3 id="ontwikkelingsgerichte-feedbackcriteria">Ontwikkelingsgerichte feedbackcriteria</h3>
+<p>De feedback op deze opdracht richt zich op:</p>
+<ul><li><p>helderheid: beschrijf je de toets en de kwetsbaarheden begrijpelijk en concreet;</p></li><li><p>onderbouwing: leg je uit waarom iets kwetsbaar of juist sterk is;</p></li><li><p>passendheid: sluiten je verbetervoorstellen aan op jouw mbo- of hbo-context;</p></li><li><p>realiteitszin: zijn je verbeteringen uitvoerbaar voor docent en student;</p></li><li><p>toetskundig inzicht: laat je zien dat je denkt vanuit leerdoel en bewijs van beheersing.</p></li></ul>
+<span id="h.z6p5i0cs58zj"></span>
+<h2 id="concrete-prompts-voor-het-uitvoeren-van-de-prestatie">Concrete prompts voor het uitvoeren van de prestatie</h2>
+<p>Hieronder staan voorbeeldprompts die deelnemers kunnen gebruiken. Het doel is niet om de AI de analyse te laten overnemen, maar om het eigen denken te structureren en aan te scherpen.</p>
+<span id="h.j92ggh5f8dkd"></span>
+<h3 id="prompt-1-eerste-analyse-van-een-bestaande-toets">Prompt 1 – eerste analyse van een bestaande toets</h3>
+<p>Ik ben docent in het [mbo/hbo] en gebruik deze toets: [beschrijf de toets]. Analyseer welke onderdelen van deze toets kwetsbaar zijn voor generatieve AI. Leg per onderdeel in eenvoudige taal uit waarom.</p>
+<span id="h.n16dnsjhafja"></span>
+<h3 id="prompt-2-kenmerken-van-een-kwetsbare-toets">Prompt 2 – kenmerken van een kwetsbare toets</h3>
+<p>Geef mij een praktische checklist met kenmerken van een toets die kwetsbaar is voor generatieve AI. Schrijf de checklist voor docenten met weinig AI-kennis.</p>
+<span id="h.hgmj402l9f29"></span>
+<h3 id="prompt-3-wat-kan-blijven-werken">Prompt 3 – wat kan blijven werken?</h3>
+<p>Ik geef les in [opleiding/vak]. Noem 8 toetsvormen die in mijn context sterker kunnen werken dan een generieke thuisopdracht. Licht per vorm kort toe waarom.</p>
+<span id="h.pkrl4nwult3b"></span>
+<h3 id="prompt-4-mbo-variant">Prompt 4 – mbo-variant</h3>
+<p>Ik geef les in het mbo binnen [opleiding]. Geef drie voorbeelden van kwetsbare toetsvormen en zet daar drie sterkere alternatieven tegenover die beter passen in een AI-rijke onderwijscontext.</p>
+<span id="h.4fu91wvre6cx"></span>
+<h3 id="prompt-5-hbo-variant">Prompt 5 – hbo-variant</h3>
+<p>Ik geef les in het hbo binnen [opleiding]. Geef drie voorbeelden van kwetsbare toetsvormen en zet daar drie sterkere alternatieven tegenover die beter passen in een AI-rijke onderwijscontext.</p>
+<span id="h.esgewwme6u3x"></span>
+<h3 id="prompt-6-kiezen-tussen-behouden-aanpassen-of-vervangen">Prompt 6 – kiezen tussen behouden, aanpassen of vervangen</h3>
+<p>Hier is mijn bestaande toets: [beschrijving]. Maak een tabel met drie kolommen: behouden, aanpassen en vervangen. Plaats de onderdelen van mijn toets in één van die kolommen en geef per onderdeel een korte reden.</p>
+<span id="h.y0ugr1c0oxue"></span>
+<h3 id="prompt-7-van-kwetsbaar-naar-sterker-ontwerp">Prompt 7 – van kwetsbaar naar sterker ontwerp</h3>
+<p>Herschrijf deze toets niet volledig, maar geef mij twee kleine en twee grotere verbeteringen om deze toets minder kwetsbaar te maken voor generatieve AI: [beschrijving toets].</p>
+<span id="h.yjag5bmxh361"></span>
+<h3 id="prompt-8-studentinstructie-aanscherpen">Prompt 8 – studentinstructie aanscherpen</h3>
+<p>Maak een korte conceptinstructie voor studenten bij deze toets: wat mogen zij wel doen met AI, wat niet, en wat moeten zij vermelden? Houd de taal eenvoudig en duidelijk.</p>
+<span id="h.awpdkm89tysx"></span>
+<h2 id="bronnenlijst-in-apa-7">Bronnenlijst in APA 7</h2>
+<ul><li><p>Attewell, S. (2024, April 22). Exploring AI and assessment – avoid, outrun or embrace. Jisc.</p></li><li><p>Beekman, K., Draaijer, S., Beckers, J., Schagen, E., &amp; Hofman, I. (2025a). Aanpakken voor het ontwerpen van AI-gedreven toetstaken (Handreiking 3). Npuls.</p></li><li><p>Beekman, K., Draaijer, S., Beckers, J., Schagen, E., &amp; Hofman, I. (2025b). Toetsing en examinering in het tijdperk van AI (Handreiking 1). Npuls.</p></li><li><p>Npuls. (2025, May 27). Visie op toetsing, examinering en AI + handreikingen. Npuls.</p></li></ul>
+</div>
+<div class="content-section">
+<figure class="theme-figure"><img src="../assets/start-12.webp" width="260" height="255" alt=""></figure>
+<span id="h.mizo3qxkvxw0"></span>
+<h2 id="colofon-en-disclaimer">COLOFON en disclaimer</h2>
+<p>Deze website is ontwikkelt door Allard Strijker. Zie <a href="https://allardstrijker.github.io/website/">www.allardstrijker.nl</a> voor meer infomatie en achtergrond. De website is ontwikkelt als showcase AI. De teksten zijn dus ook hoofdzakelijk gegenereerd door AI, de inhoud is gecontroleerd op fouten en hersteld waar nodig. Gebruik is volledig op eigen risico.</p>
+<span id="h.u1ustlpdcrz0"></span>
+<h3 id="promptverantwoording">Promptverantwoording</h3>
+<p>De prompt om de inhoud te genereren is als volgt, persoonlijke instellingen en eerdere resultaten daargelaten. Resultaten in het verleden geven dus geen garantie voor de toekomst en mijn resultaten zullen niet overeenkomen met gebruikers van anderen. Zie ook basis AI kennis.</p>
+<span id="h.w9qa93f6cjhu"></span>
+<h3 id="prompt">Prompt</h3>
+<p>Werk Thema [nummer en titel] uit voor een online cursus over AI en toetsing voor mbo- en hbo-docenten met minimale AI-kennis.</p>
+<p>Gebruik exact deze structuur:</p>
+<p>- Introductie</p>
+<p>- Leerresultaten</p>
+<p>- Prestatie</p>
+<p>- Prestatie-indicatoren</p>
+<p>- Inhoud</p>
+<p>- Toetsing</p>
+<p>- Concrete prompts voor het uitvoeren van de prestatie</p>
+<p>- Bronnenlijst in APA 7</p>
+<p>Eisen:</p>
+<p>- eenvoudige, concrete taal</p>
+<p>- geen abstracte beleidstaal</p>
+<p>- expliciete koppeling tussen thema en prestatie</p>
+<p>- voorbeelden uit mbo en hbo</p>
+<p>- APA-verwijzingen in de lopende tekst</p>
+<p>- volledige APA-bronnenlijst achteraf</p>
+<p>- direct bruikbaar in een online cursus of LMS</p>
+<p>- concrete voorbeeldprompts voor Copilot</p>
+</div>
+      </article>
+    </main>
+
+    <aside class="column right-column">
+      <nav class="panel" aria-labelledby="toc-title">
+        <h2 id="toc-title">Op deze pagina</h2>
+        <ul class="compact-list">
+<li class="toc-h2"><a href="#thema-2-wat-kan-niet-meer-wat-wel">Thema 2. Wat kan niet meer, wat wel?</a></li>
+<li class="toc-h3"><a href="#introductie">Introductie</a></li>
+<li class="toc-h3"><a href="#leerresultaten">Leerresultaten</a></li>
+<li class="toc-h3"><a href="#prestatie">Prestatie</a></li>
+<li class="toc-h3"><a href="#prestatie-indicatoren">Prestatie-indicatoren</a></li>
+<li class="toc-h2"><a href="#inhoud">Inhoud</a></li>
+<li class="toc-h2"><a href="#toetsing">Toetsing</a></li>
+<li class="toc-h3"><a href="#formatieve-opdracht">Formatieve opdracht</a></li>
+<li class="toc-h3"><a href="#ontwikkelingsgerichte-feedbackcriteria">Ontwikkelingsgerichte feedbackcriteria</a></li>
+<li class="toc-h2"><a href="#concrete-prompts-voor-het-uitvoeren-van-de-prestatie">Concrete prompts voor het uitvoeren van de prestatie</a></li>
+<li class="toc-h2"><a href="#bronnenlijst-in-apa-7">Bronnenlijst in APA 7</a></li>
+<li class="toc-h2"><a href="#colofon-en-disclaimer">COLOFON en disclaimer</a></li>
+<li class="toc-h3"><a href="#promptverantwoording">Promptverantwoording</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+</body>
+</html>

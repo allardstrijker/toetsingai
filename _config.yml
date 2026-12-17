@@ -1,0 +1,9 @@
+title: "AI en Toetsing"
+subtitle: "Cursus voor docenten in het mbo en hbo"
+repository: allardstrijker/toetsingai
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude: [README.md]
